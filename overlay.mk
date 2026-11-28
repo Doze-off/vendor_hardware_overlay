@@ -93,13 +93,13 @@ PRODUCT_PACKAGES += \
 	treble-overlay-infinix-zero6 \
 	treble-overlay-infinix-zeroxpro \
 	treble-overlay-inoi-a75 \
-	treble-overlay-lenovo-P89990JA1 \
-	treble-overlay-lenovo-P89990JA1-systemui \
 	treble-overlay-lenovo-Q706F \
 	treble-overlay-lenovo-TB610FU \
 	treble-overlay-lenovo-Y70 \
 	treble-overlay-lenovo-k5pro \
 	treble-overlay-lenovo-p11_pro_plus \
+	treble-overlay-lenovo-p89990ja1 \
+	treble-overlay-lenovo-p89990ja1-systemui \
 	treble-overlay-lenovo-s5 \
 	treble-overlay-lenovo-s5pro \
 	treble-overlay-lenovo-tabv7 \
