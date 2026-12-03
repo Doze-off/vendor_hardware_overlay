@@ -10,6 +10,10 @@
 -->
 <resources>
 
-    <!-- (Empty — all values generated dynamically) -->
+    <!-- Infinity X's generated product RRO does not load its idmap in
+         SystemUI on this GSI, so the AOSP default (false) hides the lock
+         screen shortcut customization. This overlay is loaded, so it enables
+         the feature. -->
+    <bool name="custom_lockscreen_shortcuts_enabled">true</bool>
 
 </resources>
