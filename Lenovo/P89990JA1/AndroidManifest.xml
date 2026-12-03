@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="me.phh.treble.overlay.lenovo.p89990ja1"
-    android:versionCode="1"
-    android:versionName="1.0">
+    android:versionCode="2"
+    android:versionName="1.1">
     <overlay android:targetPackage="android"
-        android:requiredSystemPropertyName="ro.product.device"
+        android:requiredSystemPropertyName="ro.product.vendor.device"
         android:requiredSystemPropertyValue="P89990JA1"
-        android:priority="628"
+        android:priority="712"
         android:isStatic="true" />
 </manifest>
