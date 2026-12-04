@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Values below are taken from the stock Tecno CK6n vendor overlays
+        (/vendor/overlay/FrameworkResOverlay.apk and FrameworkResOverlayExt.apk)
+        and from the MTK device configuration used by the TrebleDroid Tecno
+        overlays.  They are the hardware-specific values a GSI cannot know.
+
+        The following keys are newer than the framework used by tests/knownKeys,
+        so tests/tests.sh asks for an explicit justification:
+        I swear it makes sense to set config_supportsCamToggle, and I can completely explain why.
+        I swear it makes sense to set config_supportsMicToggle, and I can completely explain why.
+        I swear it makes sense to set config_wallpaperMaxScale, and I can completely explain why.
+        I swear it makes sense to set config_num_physical_slots, and I can completely explain why.
+        I swear it makes sense to set config_shortPressOnPowerBehavior, and I can completely explain why.
+    -->
+
+    <!-- Brightness / display -->
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+        <item>8</item>
+        <item>64</item>
+        <item>98</item>
+        <item>104</item>
+        <item>110</item>
+        <item>116</item>
+        <item>122</item>
+        <item>128</item>
+        <item>134</item>
+        <item>182</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+    </integer-array>
+    <integer-array name="config_autoBrightnessLevels">
+        <item>128</item>
+        <item>256</item>
+        <item>384</item>
+        <item>512</item>
+        <item>640</item>
+        <item>768</item>
+        <item>896</item>
+        <item>1024</item>
+        <item>2048</item>
+        <item>4096</item>
+        <item>6144</item>
+        <item>8192</item>
+        <item>10240</item>
+        <item>12288</item>
+        <item>14336</item>
+        <item>16384</item>
+        <item>18432</item>
+    </integer-array>
+    <integer-array name="config_availableColorModes">
+        <item>-1</item>
+    </integer-array>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.2</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1</item>
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.00196078</item>
+    <item name="config_wallpaperMaxScale" format="float" type="dimen">1</item>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">2000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">3000</integer>
+    <integer name="config_screenBrightnessDoze">5</integer>
+    <string name="config_displayLightSensorType">android.sensor.light</string>
+
+    <!-- Power / doze / proximity -->
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+    <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
+    <integer name="config_shortPressOnPowerBehavior">1</integer>
+
+    <!-- Input / navigation / sensors -->
+    <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_supportsCamToggle">true</bool>
+    <bool name="config_supportsMicToggle">true</bool>
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+
+    <!-- Biometrics: under-display fingerprint (0:2:15) + face (1:8:4095) -->
+    <string-array name="config_biometric_sensors">
+        <item>0:2:15</item>
+        <item>1:8:4095</item>
+    </string-array>
+
+    <!-- Wireless display / panel refresh.
+         The Camon 20 panel is 60 Hz; the stock vendor overlay still carries
+         a stale 91 Hz value, so it is corrected here. -->
+    <bool name="config_enableWifiDisplay">true</bool>
+    <integer name="config_defaultRefreshRate">60</integer>
+    <integer name="config_defaultPeakRefreshRate">60</integer>
+
+    <!-- Telephony / SIM (MTK) -->
+    <integer name="config_num_physical_slots">2</integer>
+    <bool name="config_hotswapCapable">true</bool>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+    <bool name="skip_restoring_network_selection">true</bool>
+</resources>
