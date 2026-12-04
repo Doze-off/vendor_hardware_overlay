@@ -373,6 +373,7 @@ PRODUCT_PACKAGES += \
 	treble-overlay-tecno-camon20pro4g-systemui \
 	treble-overlay-tecno-camon50ultra \
 	treble-overlay-tecno-camon50ultra-systemui \
+	treble-overlay-tecno-ck6n \
 	treble-overlay-tecno-pova4 \
 	treble-overlay-tecno-pova4-systemui \
 	treble-overlay-tecno-pova4pro \
