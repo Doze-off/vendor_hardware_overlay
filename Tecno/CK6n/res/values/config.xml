@@ -87,6 +87,16 @@
         <item>1:8:4095</item>
     </string-array>
 
+    <!-- Under-display fingerprint geometry (Goodix optical sensor).
+         Center of the sensor on the 1080x2400 panel, in pixels, and the
+         sensor radius in pixels. Matches the stock Tecno overlay values
+         (540, 2020). -->
+    <integer-array name="config_udfps_sensor_props" translatable="false">
+        <item>540</item>   <!-- sensorLocationX -->
+        <item>2020</item>  <!-- sensorLocationY -->
+        <item>91</item>    <!-- sensorRadius -->
+    </integer-array>
+
     <!-- Wireless display / panel refresh.
          The Camon 20 panel is 60 Hz; the stock vendor overlay still carries
          a stale 91 Hz value, so it is corrected here. -->
