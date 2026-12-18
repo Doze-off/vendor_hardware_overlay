@@ -25,6 +25,12 @@
     <dimen name="secondary_rounded_corner_radius_top">15px</dimen>
     <dimen name="secondary_rounded_corner_radius_bottom">15px</dimen>
 
+    <dimen name="status_bar_height_default">28dp</dimen>
+    <dimen name="status_bar_height">28dp</dimen>
+    <dimen name="status_bar_height_portrait">28dp</dimen>
+    <dimen name="status_bar_height_landscape">28dp</dimen>
+    <dimen name="quick_qs_offset_height">28dp</dimen>
+
     <string name="config_displayLightSensorType" translatable="false">android.sensor.light</string>
 
     <integer name="config_screenBrightnessDim">15</integer>
