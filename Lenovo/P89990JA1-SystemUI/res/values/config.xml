@@ -9,7 +9,5 @@
     Edit config.env and re-build to change.
 -->
 <resources>
-
-    <!-- (Empty — all values generated dynamically) -->
-
+  <bool name="doze_pickup_performs_proximity_check">false</bool>
 </resources>
