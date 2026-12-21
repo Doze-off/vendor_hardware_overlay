@@ -106,6 +106,7 @@ PRODUCT_PACKAGES += \
 	treble-overlay-lenovo-tabv7 \
 	treble-overlay-lenovo-tabv7-systemui \
 	treble-overlay-lenovo-tb-x505 \
+	treble-overlay-lenovo-tb350fu \
 	treble-overlay-lenovo-y700_2023 \
 	treble-overlay-lenovo-y700_2023-systemui \
 	treble-overlay-lenovo-z5 \
