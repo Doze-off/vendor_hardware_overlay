@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Lenovo Tab P11 (2nd Gen) TB350FU (MTK Helio G99 / mt6789, Wi-Fi, 1200x2000 120Hz)
+
+    Values taken from the stock TB350FU_S230982_251013_ROW firmware
+    (super.img -> product_a):
+      - product/overlay/framework-res__auto_generated_rro_product.apk
+      - product/overlay/LgsiFrameworksOverlay.apk
+    Only entries that are not already provided by the vendor overlays
+    (vendor/overlay/FrameworkResOverlay.apk, FrameworkResOverlayExt.apk) are listed.
+    The vendor partition is not touched by a GSI flash, so those values stay active.
+    The power profile is provided by the vendor overlay and is not duplicated here.
+-->
+<resources>
+    <!-- Display calibration: auto-brightness (from LgsiFrameworksOverlay.apk) -->
+    <integer-array name="config_autoBrightnessDisplayValuesNits">
+        <item>40</item>
+        <item>40</item>
+        <item>100</item>
+        <item>150</item>
+        <item>300</item>
+        <item>420</item>
+        <item>490</item>
+    </integer-array>
+    <integer-array name="config_autoBrightnessLevels">
+        <item>10</item>
+        <item>60</item>
+        <item>210</item>
+        <item>350</item>
+        <item>420</item>
+        <item>1000</item>
+    </integer-array>
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>0</item>
+        <item>32</item>
+        <item>51</item>
+        <item>77</item>
+        <item>153</item>
+        <item>214</item>
+        <item>255</item>
+    </integer-array>
+    <integer-array name="config_screenBrightnessNits">
+        <item>0</item>
+        <item>40</item>
+        <item>100</item>
+        <item>150</item>
+        <item>300</item>
+        <item>420</item>
+        <item>490</item>
+    </integer-array>
+    <!-- No always-on display on this LCD tablet (from LgsiFrameworksOverlay.apk) -->
+    <bool name="config_dozeAlwaysOnDisplayAvailable">false</bool>
+
+    <!-- Tethering interface names (from framework-res__auto_generated_rro_product.apk) -->
+    <string-array name="config_tether_bluetooth_regexs">
+        <item>bt-pan</item>
+        <item>bt-dun</item>
+    </string-array>
+    <string-array name="config_tether_usb_regexs">
+        <item>rndis\\d</item>
+    </string-array>
+    <string-array name="config_tether_wifi_regexs">
+        <item>ap\\d</item>
+    </string-array>
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+    <bool name="skip_restoring_network_selection">true</bool>
+</resources>
