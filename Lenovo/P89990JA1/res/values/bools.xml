@@ -17,7 +17,8 @@
     <bool name="config_showNavigationBar">true</bool>
 
     <!-- Display: Screen wake on unplug -->
-
+    <bool name="config_unplugTurnsOnScreen">true</bool>
+    
     <!-- Connectivity: Hot-swappable SIM -->
     <bool name="config_hotswapCapable">true</bool>
 
