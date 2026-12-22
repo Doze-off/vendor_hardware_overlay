@@ -43,11 +43,11 @@
     <dimen name="secondary_rounded_corner_radius_top">100px</dimen>
     <dimen name="secondary_rounded_corner_radius_bottom">100px</dimen>
 
-    <dimen name="status_bar_height_default">128px</dimen>
-    <dimen name="status_bar_height">128px</dimen>
-    <dimen name="status_bar_height_portrait">128px</dimen>
-    <dimen name="status_bar_height_landscape">79px</dimen>
-    <dimen name="quick_qs_offset_height">128px</dimen>
+    <dimen name="status_bar_height_default">130px</dimen>
+    <dimen name="status_bar_height">130px</dimen>
+    <dimen name="status_bar_height_portrait">130px</dimen>
+    <dimen name="status_bar_height_landscape">90px</dimen>
+    <dimen name="quick_qs_offset_height">130px</dimen>
 
     <string name="config_displayLightSensorType" translatable="false">android.sensor.light</string>
 
