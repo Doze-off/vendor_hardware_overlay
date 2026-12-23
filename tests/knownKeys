@@ -166,3 +166,4 @@ rounded_corner_content_padding
 config_displayLightSensorType
 config_screenBrightnessDozeFloat
 config_screenBrightnessDimFloat
+config_udfps_sensor_props
