@@ -71,7 +71,16 @@
     <!-- Power / doze / proximity -->
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
     <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
-    <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
+    <!-- AOSP's default, intentionally overriding the stock Tecno vendor overlay's
+         true value. With true, proximity screen-off during a SIM call allows deep
+         suspend; on this device the MTK audio HAL then fails to resume
+         (pcm_write -32 / ALOCK timeouts / DENOISE-PATCH) and call audio drops out
+         or distorts until the screen wakes. Verified on CK6n: holding a partial
+         wake lock across a 63 s proximity screen-off prevented suspend and all
+         audio errors, while unplugged screen-off calls reproduced deep suspend
+         and the audio failure. Keeping false makes PowerManager hold the CPU
+         suspend blocker while proximity keeps the screen off. -->
+    <bool name="config_suspendWhenScreenOffDueToProximity">false</bool>
     <integer name="config_shortPressOnPowerBehavior">1</integer>
 
     <!-- Input / navigation / sensors -->
