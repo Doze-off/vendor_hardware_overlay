@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Physical center of the Goodix under-display fingerprint sensor on
+         the 1080x2400 panel, used by SystemUI to place the FOD icon. -->
+    <dimen name="physical_fingerprint_sensor_center_screen_location_x">540.0px</dimen>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_y">2020.0px</dimen>
+</resources>
