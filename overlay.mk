@@ -94,6 +94,8 @@ PRODUCT_PACKAGES += \
 	treble-overlay-infinix-zero6 \
 	treble-overlay-infinix-zeroxpro \
 	treble-overlay-inoi-a75 \
+	treble-overlay-lava-lxx521 \
+	treble-overlay-lava-lxx521-systemui \
 	treble-overlay-lenovo-P89990JA1 \
 	treble-overlay-lenovo-P89990JA1-systemui \
 	treble-overlay-lenovo-Q706F \
